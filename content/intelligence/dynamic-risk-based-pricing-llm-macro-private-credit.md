@@ -1,12 +1,12 @@
 ---
-title: "Layer C: apable of"
+title: "Dynamic Risk-Based Pricing: LLM Macro Private Credit"
 slug: "dynamic-risk-based-pricing-llm-macro-private-credit"
 description: "Human‑only risk committees are drifting into irrelevance."
 date: "2026-03-26"
 tags: []
 categories: ["Intelligence"]
 canonical_url: "https://hylten.github.io/Alpha/intelligence/dynamic-risk-based-pricing-llm-macro-private-credit/"
-meta_title: "Layer C: apable of"
+meta_title: "Dynamic Risk-Based Pricing: LLM Macro Private Credit"
 meta_description: "Human‑only risk committees are drifting into irrelevance."
 featured_image: ""
 draft: false
@@ -91,9 +91,7 @@ The architecture converts macro uncertainty into advantage. It produces returns 
 
 - Agentic Infrastructure Inquiry If you intend to build this system-not as a concept but as an operational architecture-you need an agentic
 
-## Layer C: apable of
-
-:
+## Capable of:
 
 - autonomous data ingestion
 
